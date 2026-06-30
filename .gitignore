@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+reports/review_queue.json
+reports/corrections.json
